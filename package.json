@@ -35,7 +35,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "node-hid": "^3.4.0",
+    "node-hid": "^3.5.0",
     "ws": "^8.22.0"
   },
   "devDependencies": {
