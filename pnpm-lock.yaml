@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       node-hid:
-        specifier: ^3.4.0
-        version: 3.4.0
+        specifier: ^3.5.0
+        version: 3.5.0
       ws:
         specifier: ^8.22.0
         version: 8.22.0
@@ -315,8 +315,8 @@ packages:
     resolution: {integrity: sha512-VijLXbi3UACN69I0JVXJsX4tjACjNoQDgv2gTF6sx2wWEi8tkSg2eX8p5gSIFi8z2+DL3oHmY6OyKce38SDolg==}
     engines: {node: ^18 || ^20 || >= 21}
 
-  node-hid@3.4.0:
-    resolution: {integrity: sha512-Br7EO3bJARAJBdtcsGzF/Vs5TjfbkaMdglqLQ+Rk9GOGgVqv5DxYUVH5znLerJU+OfBWw8sd552Ujcprz1bG9g==}
+  node-hid@3.5.0:
+    resolution: {integrity: sha512-LUSXYpCX+FTm5RiNRpMT5ZV76cewjbda2zx+KL9zZ15FRLXaxl+R/S7VJjucnQJk8fNhgkb0XjTzKD1jOfgjtw==}
     engines: {node: '>=10.16'}
     hasBin: true
 
@@ -417,7 +417,7 @@ snapshots:
 
   node-addon-api@8.9.2: {}
 
-  node-hid@3.4.0:
+  node-hid@3.5.0:
     dependencies:
       node-addon-api: 8.9.2
       pkg-prebuilds: 1.1.0
